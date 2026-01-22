@@ -1,0 +1,43 @@
+# Fichiers volumineux à ignorer (trop lourds pour Git)
+web-access-server-log/access.log
+
+# Fichiers système / temporaires
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Environnements virtuels
+venv/
+ENV/
+.env
+
+# Fichiers Docker
+.dockerignore
+
+# Fichiers IDE / éditeurs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs et données générées
+logs/
+output/
+data-lake/          # Ne pas versionner les données générées
